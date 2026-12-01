@@ -1,0 +1,34 @@
+{
+  "request": {
+    "starts": 540,
+    "ends": 600,
+    "required": 2,
+    "shifts": [
+      {
+        "worker": "a",
+        "starts": 540,
+        "ends": 600
+      },
+      {
+        "worker": "b",
+        "starts": 555,
+        "ends": 585
+      }
+    ]
+  },
+  "result": {
+    "gaps": [
+      {
+        "starts": 540,
+        "ends": 555,
+        "on_duty": 1
+      },
+      {
+        "starts": 585,
+        "ends": 600,
+        "on_duty": 1
+      }
+    ],
+    "uncovered_person_minutes": 30
+  }
+}
